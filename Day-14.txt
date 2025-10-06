@@ -1,0 +1,50 @@
+Date: 26th July 2025
+📘 Topic: Adding Images, Media, and Managing Relative Paths
+⏰ Duration: 1 Hour
+
+⸻
+
+✅ What I Learned Today:
+
+📌 Working with Images:
+	•	Used the <img> tag to insert images into different pages.
+	•	Learned to manage relative paths for images stored in folders.
+
+ Types of Paths:
+	•	Relative Path: Based on the location of the HTML file.
+Example: images/photo.jpg
+	•	Absolute Path: Includes the full URL.
+Example: https://example.com/photo.jpg
+
+📌 Adding Other Media:
+	•	Embedded videos using the <video> tag.
+	•	Added background images using CSS:
+
+What I Practiced:
+	•	Created an images/ folder and placed all website images there.
+	•	Inserted a logo in the header of every page.
+	•	Used a background image on the homepage.
+	•	Embedded a short video in the About page using the <video> tag.
+
+<video width="320" height="240" controls>
+  <source src="media/intro.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+New Tags or Concepts I Learned:
+	•	<img> for images
+	•	<video> with controls, src, and type
+	•	Using relative paths for organized folder-based websites
+	•	CSS background-image
+
+⸻
+
+😌 My Reflection:
+
+Today was really enjoyable! Adding media made my website feel more dynamic and visually appealing. Learning how to manage folders and paths was a bit tricky at first, but now I feel more confident. The moment the video played smoothly on my site felt like a big achievement!
+
+⸻
+
+🎯 Next Day Goal:
+	•	Add a Contact Form to the Contact page using HTML form elements
+	•	Learn how to style forms using CSS
