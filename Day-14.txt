@@ -1,4 +1,4 @@
-Date: 26th July 2025
+Date: 8 July 2025
 📘 Topic: Adding Images, Media, and Managing Relative Paths
 ⏰ Duration: 1 Hour
 
@@ -47,4 +47,5 @@ Today was really enjoyable! Adding media made my website feel more dynamic and v
 
 🎯 Next Day Goal:
 	•	Add a Contact Form to the Contact page using HTML form elements
+
 	•	Learn how to style forms using CSS
